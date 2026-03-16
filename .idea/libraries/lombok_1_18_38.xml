@@ -2,7 +2,10 @@
   <library name="lombok-1.18.38">
     <CLASSES>
       <root url="jar://$PROJECT_DIR$/../../jars/lombok-1.18.38.jar!/" />
-      <root url="jar://$PROJECT_DIR$/../../jars/bcprov-jdk18on-1.78.1.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../jars/bcprov-jdk18on-1.83.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../jars/bcpkix-jdk18on-1.83.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../jars/bcutil-jdk18on-1.83.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../jars/slf4j-api-2.0.16.jar!/" />
     </CLASSES>
     <JAVADOC />
     <SOURCES />
