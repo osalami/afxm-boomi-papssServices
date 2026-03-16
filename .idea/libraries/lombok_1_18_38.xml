@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="lombok-1.18.38">
+    <CLASSES>
+      <root url="jar://$PROJECT_DIR$/../../jars/lombok-1.18.38.jar!/" />
+      <root url="jar://$PROJECT_DIR$/../../jars/bcprov-jdk18on-1.78.1.jar!/" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+  </library>
+</component>
